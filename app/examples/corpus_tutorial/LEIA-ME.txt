@@ -1,0 +1,9 @@
+Corpus didático do Manual do GraphoriText (textos fictícios, escritos para o tutorial).
+
+1_documentos_brutos: um texto por arquivo (DOCX, TXT e PDF).
+2_arquivo_consolidado.txt: 12 textos com cabeçalhos **** e variáveis grupo e tipo.
+3_tabela_estruturada.xlsx: os mesmos 12 textos em planilha (ID, grupo, tipo, Texto).
+4_corpus_iramuteq_preparado.txt: formato IRaMuTeQ com "pessoa_com_deficiência" já unido.
+
+Os textos têm, de propósito, erros para praticar: acessibilidde, escolla, inclusao, deficiencia,
+mercadode (palavras coladas) e auto-estima / autoestima (variante gráfica).

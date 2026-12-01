@@ -1,0 +1,36 @@
+**** *id_01 *grupo_professores *tipo_entrevista
+Na minha escola, a pessoa_com_deficiência ainda encontra muitas barreiras. A acessibilidade não é só rampa: é também material adaptado. Quando uma pessoa_com_deficiência chega à sala, a turma aprende junto. A tecnologia assistiva ajuda, mas falta formação de professores. A inclusão escolar depende de planejamento e de apoio da gestão. A escola precisa mudar a cultura da escola inteira. A inclusão é um direito.
+
+**** *id_02 *grupo_professores *tipo_entrevista
+Eu trabalho com a língua brasileira de sinais há dez anos. A língua brasileira de sinais abriu portas para os estudantes surdos. A pessoa_com_deficiência auditiva precisa de intérprete em todas as aulas. Sem acessibilidade na comunicação, não existe inclusão escolar. A formação de professores deveria incluir a língua brasileira de sinais.
+
+**** *id_03 *grupo_estudantes *tipo_relato
+Sou uma pessoa_com_deficiência visual. Uso tecnologia assistiva todos os dias: leitor de tela e lupa eletrônica. Na escolla, os textos chegavam sem descrição das imagens. A acessibilidde digital ainda é um problema. Quando os professores adaptam o material, minha auto-estima melhora e eu participo mais. Cada tipo de deficiência pede um apoio diferente.
+
+**** *id_04 *grupo_estudantes *tipo_relato
+As pessoas_com_deficiência querem estudar e trabalhar como todo mundo. No mercado de trabalho, a pessoa_com_deficiência enfrenta preconceito. A lei de cotas ajudou, mas o mercadode trabalho ainda exige mais do que a lei. A acessibilidade das empresas é pequena. A tecnologia assistiva poderia resolver muitos problemas.
+
+**** *id_05 *grupo_gestores *tipo_entrevista
+Como gestora, vejo que a inclusão escolar exige recursos. Compramos tecnologia assistiva e reformamos banheiros para a acessibilidade. A pessoa_com_deficiência precisa ser ouvida nas decisões. A formação de professores é contínua. As famílias das pessoas_com_deficiência participam do conselho da escola. A inclusão começa na matrícula, e a escola deve acolher cada deficiência com respeito.
+
+**** *id_06 *grupo_gestores *tipo_entrevista
+O atendimento educacional especializado acontece no contraturno. A sala de recursos tem tecnologia assistiva e materiais em braile. A inclusão escolar melhorou quando a equipe estudou junto. A pessoa com deficiencia intelectual aprende de outro jeito, e isso é respeitado. A acessibilidade é responsabilidade de toda a escola.
+
+**** *id_07 *grupo_professores *tipo_relato
+Na formação de professores, aprendi a planejar aulas acessíveis. A autoestima dos estudantes cresce quando eles se veem representados. Uma pessoa_com_deficiência física me ensinou que a acessibilidade começa na atitude. O mercado de trabalho também precisa dessa mudança de atitude. Falar de deficiência na escola ainda causa desconforto. A inclusão exige diálogo.
+
+**** *id_08 *grupo_estudantes *tipo_entrevista
+Eu sou surdo e a língua brasileira de sinais é a minha primeira língua. Na faculdade, a inclusao foi difícil no começo. Depois chegou o intérprete e a acessibilidade melhorou. Quero entrar no mercado de trabalho como qualquer pessoa. A pessoa_com_deficiência não quer pena, quer oportunidade.
+
+**** *id_09 *grupo_gestores *tipo_relato
+A empresa contratou pessoas_com_deficiência por causa da lei de cotas. Com o tempo, a equipe percebeu o valor da diversidade. Investimos em tecnologia assistiva e em acessibilidade no prédio. O mercado de trabalho ganha quando inclui a pessoa_com_deficiência. A autoestima dos novos colegas foi visível no primeiro mês. A deficiência não impede o trabalho quando há apoio. A inclusão faz bem para a empresa.
+
+**** *id_10 *grupo_professores *tipo_entrevista
+A inclusão escolar não acontece sozinha. Precisamos de formação de professores, de tecnologia assistiva e de tempo para planejar. A pessoa_com_deficiência tem direito à acessibilidade em todas as atividades. Não basta matricular: é preciso garantir a aprendizagem. A deficiencia não define o estudante.
+
+**** *id_11 *grupo_estudantes *tipo_relato
+Minha mãe lutou pela minha matrícula. Sou uma pessoa_com_deficiência e estudei em escola comum. Os colegas aprenderam a língua brasileira de sinais para conversar comigo. A acessibilidade veio aos poucos. Hoje procuro emprego no mercado de trabalho e sinto orgulho da minha trajetória. Na escola, a minha deficiência deixou de ser assunto proibido. A inclusão mudou a minha vida.
+
+**** *id_12 *grupo_gestores *tipo_entrevista
+A política de inclusão escolar trouxe desafios e conquistas. A pessoa_com_deficiência deixou de ficar isolada. A acessibilidade virou critério nas compras. A tecnologia assistiva entrou no orçamento. A formação de professores passou a ser obrigatória na rede.
+
